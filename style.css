@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5% 0;
+    width: auto;
+    gap: 10px;
+    background-color: rgb(0, 0, 136);
+    color: white;
+}
+
+.cabecalho__titulo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.cabecalho__menu__link {
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.cabecalho__menu__link:active {
+    transform: scale(1.1);
+}
+
+.conteudo__sidebar {
+    background-color: rgba(0, 0, 255, 0.411);
+}
+
+.conteudo__sidebar__itens {
+    display: flex;
+    gap: 20px;
+    padding: 4% 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteudo__sidebar__itens__item {
+    list-style: none;
+    font-weight: 600;
+}
+
+.conteudo__sidebar__itens__item__link {
+    text-decoration: none;
+    color: rgb(0, 0, 104);
+    transition: 0.2s;
+}
+
+.conteudo__sidebar__itens__item__link:active {
+    color: white;
+}
+
+.conteudo__principal {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    margin: 10% 0;
+}
+
+.conteudo__principal__card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 10px;
+    width: 90%;
+    padding: 50px 20px;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.conteudo__principal__card__texto {
+    text-align: center;
+    width: 40%;
+}
+
+#usuarios {
+    background-color: rgba(255, 255, 0, 0.411);
+}
+
+#vendas {
+    background-color: rgba(0, 255, 0, 0.411);
+}
+
+#pedidos {
+    background-color: rgba(255, 0, 0, 0.411);
+}
+
+#crescimento {
+    background-color: rgba(0, 0, 255, 0.411);
+}
+
+#avisos {
+    background-color: rgba(255, 166, 0, 0.411);
+}
+
+#meta {
+    background-color: rgba(0, 255, 255, 0.411);
+}
+
+.rodape {
+    text-align: center;
+    background-color: rgb(0, 0, 136);
+    color: white;
+    padding: 2%;
+}
